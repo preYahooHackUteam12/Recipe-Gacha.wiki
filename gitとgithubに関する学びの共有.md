@@ -35,6 +35,6 @@
 * git diff
 * git grep
 
-##その他
+## その他
 origin について  
 HEAD について
