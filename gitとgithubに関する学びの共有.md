@@ -34,3 +34,7 @@
 ## 便利機能
 * git diff
 * git grep
+
+##その他
+origin について  
+HEAD について
