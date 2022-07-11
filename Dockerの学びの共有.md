@@ -8,6 +8,3 @@
   - <a href="https://zenn.dev/tasuya/articles/da033574b85e6d">Docker+Next.jsの環境構築手順</a>
 > ## Dockerのイメージとコンテナの削除
   - <a href="https://qiita.com/tifa2chan/items/e9aa408244687a63a0ae">Dockerイメージとコンテナの削除方法</a>(Qiita)
-
-## テンプレ
-<a href=""></a>()
