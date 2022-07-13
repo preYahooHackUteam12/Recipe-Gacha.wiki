@@ -8,7 +8,7 @@
 * git branch (branch)
 * git switch (branch)
 * git checkout -b (branch)
-### 追加
+### +α
 * git branch -d 
 
 ## 更新
