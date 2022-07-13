@@ -5,6 +5,14 @@
   - .gitファイルの作成
 * git clone (repo)
 
+
+### +α
+```
+git clone --mirror <SOURCE_REPOSITORY_URL>
+cd <REPOSITORY>
+git push --mirror <DESTINATION_REPOSITORY_URL>
+```
+
 ## ブランチ系
 * git branch (branch)
   - gitのブランチを作成したり消したり確認したりできる。
