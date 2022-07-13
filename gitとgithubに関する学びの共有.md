@@ -2,11 +2,14 @@
 
 ## はじめにすること
 * git init
+  - .gitファイルの作成
 * git clone (repo)
 
 ## ブランチ系
 * git branch (branch)
+  - gitのブランチを作成したり消したり確認したりできる。
 * git switch (branch)
+  - 最近出たよ。checkoutができること多すぎてブランチを変更するのは、switch。
 * git checkout -b (branch)
 ### +α
 * git branch -d 
@@ -26,6 +29,7 @@
 * git push (repo) (branch)
 * git pull (repo) (remote branch)
 * git fetch
+  - 
 ### +α
 * git push -u
 * git remote add (name) (repo)
