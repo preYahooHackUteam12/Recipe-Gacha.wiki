@@ -30,6 +30,9 @@
 * git pull (repo) (remote branch)
 * git fetch
   - リモートブランチを引っ張る。
+* git fork
+  - クローンとほぼ同じ。プルリク可能・自分のgithubにリポジトリ作成可能、だから便利といえば便利。
+
 ### +α
 * git push -u
 * git remote add (name) (repo)
@@ -37,7 +40,9 @@
 
 ## 便利機能
 * git diff
+  - 差分を見よう。
 * git grep
+  - ファイル探せるよ。
 
 ## その他
 origin について  
