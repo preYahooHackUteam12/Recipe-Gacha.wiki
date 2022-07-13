@@ -29,7 +29,7 @@
 * git push (repo) (branch)
 * git pull (repo) (remote branch)
 * git fetch
-  - 
+  - リモートブランチを引っ張る。
 ### +α
 * git push -u
 * git remote add (name) (repo)
