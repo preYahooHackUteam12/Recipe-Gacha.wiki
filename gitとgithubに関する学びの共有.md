@@ -35,6 +35,7 @@
 
 ### +α
 * git push -u
+  - デフォルトブランチにする。はじめのときだけ使おうね。
 * git remote add (name) (repo)
 * git remote set-url (name) (repo)
 
