@@ -17,7 +17,7 @@
 * git commit
 * git commit -m
 * git merge (branch)
-### 追加
+### +α
 * git log
 * git reset
 * git stash
@@ -26,7 +26,7 @@
 * git push (repo) (branch)
 * git pull (repo) (remote branch)
 * git fetch
-### 追加
+### +α
 * git push -u
 * git remote add (name) (repo)
 * git remote set-url (name) (repo)
